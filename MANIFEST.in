@@ -1,0 +1,2 @@
+include CHANGELOG.md requirements-qa.txt .python-version
+recursive-include tests *.py
