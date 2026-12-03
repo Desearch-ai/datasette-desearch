@@ -4,10 +4,10 @@ Run a Desearch web query from the Datasette CLI and save the ranked results to a
 
 ## Install
 
-Use Python 3.12 or newer with Datasette 0.65.6 and pip in the same environment. With the wheel in your current directory, run:
+Use Python 3.12 or newer with Datasette 0.65.6 and pip in the same environment.
 
 ```sh
-datasette install ./datasette_desearch-0.1.0-py3-none-any.whl
+datasette install 'datasette-desearch==0.1.0'
 datasette plugins
 datasette desearch --help
 ```
