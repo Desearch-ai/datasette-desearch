@@ -14,7 +14,7 @@ datasette desearch --help
 
 ## Search and explore
 
-Create an API key in Desearch Console and set it as the `DESEARCH_API_KEY` environment variable through your shell or secret manager. If the variable is unset, the command asks for the key with input hidden in an interactive terminal. [Desearch API key guide](https://www.desearch.ai/docs/guide/introduction/api-keys)
+Create an API key in Desearch Console and set it as the `DESEARCH_API_KEY` environment variable through your shell or secret manager. If the variable is unset, the command asks for the key with input hidden in an interactive terminal. [Desearch API key guide](https://www.desearch.ai/docs/guide/introduction/api-keys?utm_source=datasette&utm_medium=referral)
 
 ```sh
 datasette desearch "SQLite write-ahead logging documentation" --output results.db
@@ -27,7 +27,7 @@ Use a new output path on a filesystem that supports hard links. The command pres
 
 ## Data and metering
 
-Each invocation sends one HTTPS POST to the Desearch Search API with your query, a requested count of 10, and highlights enabled. The key goes in the Authorization header. The command saves only ranked results and has no automatic retries. Opening the database in Datasette reads local data. Desearch meters Search API usage separately. [Search API documentation](https://www.desearch.ai/docs/api-reference/post-search) · [Desearch pricing](https://www.desearch.ai/pricing)
+Each invocation sends one HTTPS POST to the Desearch Search API with your query, a requested count of 10, and highlights enabled. The key goes in the Authorization header. The command saves only ranked results and has no automatic retries. Opening the database in Datasette reads local data. Desearch meters Search API usage separately. [Search API documentation](https://www.desearch.ai/docs/api-reference/post-search?utm_source=datasette&utm_medium=referral) · [Desearch pricing](https://www.desearch.ai/pricing?utm_source=datasette&utm_medium=referral)
 
 Generated databases contain returned URLs and passages. Review their contents before sharing a database or serving it on a network.
 
@@ -39,4 +39,4 @@ datasette uninstall --yes datasette-desearch
 
 Uninstalling leaves generated databases in place. Archive them or delete them separately when you no longer need them.
 
-For plugin and API support, contact support@desearch.ai. Include the plugin version, Datasette version and error text. Keep your API key private. [Desearch support](https://www.desearch.ai/contact)
+For plugin and API support, contact support@desearch.ai. Include the plugin version, Datasette version and error text. Keep your API key private. [Desearch support](https://www.desearch.ai/contact?utm_source=datasette&utm_medium=referral)
